@@ -171,6 +171,21 @@ get_header();
         color: #0073aa;
     }
     
+    .event-count-footer {
+        text-align: center;
+        margin-top: 40px;
+        padding: 20px;
+        background: #f8f9fa;
+        border-radius: 10px;
+    }
+    
+    .event-count-footer p {
+        font-size: 1.2em;
+        font-weight: 600;
+        color: #0073aa;
+        margin: 0;
+    }
+    
     @media (max-width: 768px) {
         .events-grid {
             grid-template-columns: 1fr;
@@ -237,6 +252,10 @@ get_header();
                 </div>
             </div>
         <?php endforeach; ?>
+    </div>
+    
+    <div class="event-count-footer">
+        <p><?php echo do_shortcode('[simple_event_count]'); ?></p>
     </div>
 </div>
 
